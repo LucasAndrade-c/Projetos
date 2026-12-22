@@ -1,0 +1,541 @@
+.trophy-room {
+    min-height: calc(100vh - 80px);
+    margin-top: 80px;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        to right,
+        rgba(0, 0, 0, 0.95),
+        rgba(0, 0, 0, 0.4)
+    ), url("img/titulos.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    padding: 60px 5%;
+
+    font-family: "Bebas Neue", sans-serif;
+    color: white;
+}
+
+.trophy-texto {
+    max-width: 850px;
+}
+
+.trophy-texto span {
+    color: #d4af37;
+    font-size: 25px;
+    letter-spacing: 6px;
+}
+
+.trophy-texto h2 {
+    font-size: clamp(70px, 10vw, 180px);
+    line-height: 0.9;
+    margin: 30px 0;
+}
+
+.trophy-texto strong {
+    color: #d4af37;
+}
+
+.trophy-texto p {
+    font-size: 28px;
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+}
+
+.explorar {
+    display: inline-block;
+    background: linear-gradient(
+        135deg, #f5d76e, #b8860b
+    );
+
+    color: black;
+    text-decoration: none;
+    padding: 22px 45px;
+    font-size: 26px;
+    letter-spacing: 4px;
+    transition: 0.4s ease;
+}
+
+.explorar:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 30px #d4af37;
+}
+.conquistas {
+    background: #080808;
+    color: white;
+    text-align: center;
+    padding: 100px 6%;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.conquistas > span {
+    color: #d4af37;
+    font-size: 22px;
+    letter-spacing: 6px;
+}
+
+.conquistas > h2 {
+    font-size: clamp(40px, 6vw, 75px);
+    margin: 20px 0 60px;
+}
+
+.numeros-titulos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.numero-titulo {
+    background: #111111;
+    border: 1px solid #40351c;
+    padding: 40px 20px;
+    transition: 0.4s ease;
+}
+
+.numero-titulo h3 {
+    color: #d4af37;
+    font-size: 100px;
+    margin: 0;
+}
+
+.numero-titulo p {
+    font-size: 25px;
+    letter-spacing: 3px;
+    margin: 10px 0;
+}
+
+.numero-titulo:hover {
+    transform: translateY(-10px);
+    border-color: #d4af37;
+    box-shadow: 0 0 25px #d4af3733;
+}
+
+@media (max-width: 700px) {
+    .numeros-titulos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .numero-titulo p {
+        font-size: 18px;
+    }
+}
+.galeria-trofeus {
+    background: #080808;
+    color: white;
+    text-align: center;
+    padding: 80px 6%;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.galeria-trofeus > span {
+    color: #d4af37;
+    font-size: 22px;
+    letter-spacing: 6px;
+}
+
+.galeria-trofeus > h2 {
+    font-size: clamp(40px, 6vw, 80px);
+    margin: 20px 0 60px;
+}
+
+.trofeus-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 35px;
+}
+
+.trofeu-card {
+    background: radial-gradient(
+        ellipse at center,
+        #242014,
+        #111111 75%
+    );
+    border: 1px solid #40351c;
+    padding: 35px 20px;
+    transition: 0.4s ease;
+    overflow: hidden;
+}
+
+.trofeu-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    transition: 0.5s ease;
+}
+
+.trofeu-card h3 {
+    color: #d4af37;
+    font-size: 80px;
+    margin: 20px 0 0;
+}
+
+.trofeu-card h2 {
+    font-size: 35px;
+    margin: 10px 0;
+}
+
+.trofeu-card p {
+    color: #aaaaaa;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.trofeu-card:hover {
+    transform: translateY(-10px);
+    border-color: #d4af37;
+    box-shadow: 0 0 30px #d4af3744;
+}
+
+.trofeu-card:hover img {
+    transform: scale(1.12);
+    filter: drop-shadow(0 0 20px #d4af37);
+}
+
+@media (max-width: 800px) {
+    .trofeus-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 500px) {
+    .trofeus-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.titulos-clubes {
+    background: #080808;
+    color: white;
+    padding: 100px 6%;
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.titulos-clubes > span {
+    color: #d4af37;
+    font-size: 22px;
+    letter-spacing: 6px;
+}
+
+.titulos-clubes > h2 {
+    font-size: clamp(40px, 6vw, 80px);
+    margin: 20px 0 50px;
+}
+
+.filtros {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+
+.filtros button {
+    background: #151515;
+    color: white;
+    border: 1px solid #40351c;
+    padding: 15px 25px;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 22px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.filtros button:hover,
+.filtros button.selecionado {
+    background: #d4af37;
+    color: black;
+    border-color: #d4af37;
+}
+
+#lista-titulos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.titulo-clube {
+    background: #121212;
+    border: 1px solid #40351c;
+    padding: 35px 20px;
+    transition: 0.4s ease;
+    animation: aparecer 0.5s ease;
+}
+
+.titulo-clube h3 {
+    color: #d4af37;
+    font-size: 85px;
+    margin: 0;
+}
+
+.titulo-clube h2 {
+    font-size: 30px;
+}
+
+.titulo-clube p {
+    color: #aaaaaa;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.titulo-clube:hover {
+    transform: translateY(-8px);
+    border-color: #d4af37;
+    box-shadow: 0 0 25px #d4af3733;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.timeline {
+    background: #080808;
+    color: white;
+    padding: 100px 6%;
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.timeline > span {
+    color: #d4af37;
+    font-size: 22px;
+    letter-spacing: 6px;
+}
+
+.timeline > h2 {
+    font-size: clamp(40px, 6vw, 80px);
+    margin: 20px 0 80px;
+}
+
+.linha-tempo {
+    position: relative;
+    max-width: 1300px;
+    margin: auto;
+}
+
+.linha-tempo::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: #d4af37;
+    transform: translateX(-50%);
+    box-shadow: 0 0 15px #d4af37;
+}
+
+.momento {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    gap: 10%;
+    margin-bottom: 100px;
+    opacity: 0;
+    transform: translateY(60px);
+    transition: 0.8s ease;
+}
+
+.momento.visivel {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.momento::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 18px;
+    height: 18px;
+    background: #d4af37;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 20px #d4af37;
+}
+
+.momento:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.momento img {
+    width: 45%;
+    height: 350px;
+    object-fit: cover;
+    border: 1px solid #d4af37;
+    box-sizing: border-box;
+    transition: 0.4s ease;
+}
+
+.momento img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 30px #d4af3755;
+}
+
+.momento-texto {
+    width: 45%;
+    text-align: left;
+}
+
+.momento:nth-child(even) .momento-texto {
+    text-align: right;
+}
+
+.momento-texto h3 {
+    color: #d4af37;
+    font-size: 100px;
+    margin: 0;
+}
+
+.momento-texto h2 {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.momento-texto p {
+    color: #aaaaaa;
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+.timeline .legado-final {
+    color: #d4af37;
+    font-size: 65px;
+    letter-spacing: 5px;
+}
+
+@media (max-width: 700px) {
+    .linha-tempo::before,
+    .momento::after {
+        display: none;
+    }
+
+    .momento,
+    .momento:nth-child(even) {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .momento img,
+    .momento-texto {
+        width: 100%;
+    }
+
+    .momento-texto,
+    .momento:nth-child(even) .momento-texto {
+        text-align: center;
+    }
+}
+.momento:nth-child(1) img {
+    object-position: center top;
+}
+.total-gols {
+    font-size: 90px;
+    color: #d4af37;
+    margin: 15px 0;
+    text-shadow: 0 0 25px #d4af3744;
+}
+
+.meta-gols {
+    width: 100%;
+    height: 10px;
+    background: #252525;
+    margin: 25px 0 15px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progresso-gols {
+    width: 99.1%;
+    height: 100%;
+    background: linear-gradient(
+        90deg, #b8860b, #f5d76e
+    );
+}
+
+.faltam-gols {
+    color: #d4af37;
+    font-size: 22px;
+    letter-spacing: 3px;
+}
+
+.momento:nth-child(6) img {
+    object-position: center top;
+}
+.legends {
+    min-height: 85vh;
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.85)
+        ),
+        url("img/legends.jpg");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    box-sizing: border-box;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.legends-conteudo span {
+    color: #d4af37;
+    font-size: 24px;
+    letter-spacing: 8px;
+}
+
+.legends-conteudo h2 {
+    font-size: clamp(150px, 20vw, 280px);
+    color: #d4af37;
+    margin: 0;
+    line-height: 1;
+    text-shadow: 0 0 50px #d4af3755;
+}
+
+.legends-conteudo h3 {
+    color: white;
+    font-size: clamp(45px, 7vw, 100px);
+    margin: 0;
+    letter-spacing: 5px;
+}
+
+.legends-conteudo p {
+    color: #cccccc;
+    font-size: 25px;
+    letter-spacing: 3px;
+    margin: 25px 0 40px;
+}
+
+.reviver {
+    display: inline-block;
+    background: linear-gradient(
+        135deg, #f5d76e, #b8860b
+    );
+    color: black;
+    padding: 20px 45px;
+    text-decoration: none;
+    font-size: 25px;
+    letter-spacing: 4px;
+    transition: 0.4s ease;
+}
+
+.reviver:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 35px #d4af37;
+}

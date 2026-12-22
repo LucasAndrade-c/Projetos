@@ -1,0 +1,118 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap");
+
+body {
+  background-color: black;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+*{
+    box-sizing: border-box;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 25px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  z-index: 1000;
+ background-color: black;
+  height: 80px;
+}
+
+nav h1 {
+  color: white;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 28px;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  list-style: none;
+  margin-right: 50px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-family: "Bebas Neue", sans-serif;
+  letter-spacing: 4px;
+  font-size: 20px;
+  transition: color 0.3s ease;
+}
+nav ul li a:hover{
+    color: #d4af37;
+}
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+#menu, #cr7{
+    min-height: 100vh;
+}
+
+nav ul li a.ativo{
+    color: #d4af37 !important;
+    border-bottom: 2px solid #d4af37;
+    padding-bottom: 6px;
+}
+
+.galeria {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 100px;
+}
+
+.galeria img {
+  width: 28%;
+  height: 700px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+  cursor: pointer;
+}
+.galeria img:hover {
+  transform: scale(1.07);
+}
+.video-cr7{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    gap: 50px;
+    padding: 50px;
+}
+.video-cr7 video{
+    width: 55%;
+    border-radius: 5px;
+    transition: transform 0.4s ease;
+    cursor: pointer;
+}
+.video-cr7 video:hover{
+    transform: scale(1.08);
+}
+
+.mensagem{
+    width: 40%;
+    color: white;
+    font-family:"Bebas Neue", sans-serif;
+}
+.mensagem h2{
+    font-size: 105px;
+    margin: 0;
+}
+.mensagem p{
+    font-size: 45px;
+    margin: 0;
+    letter-spacing: 2px;
+}
+.clube:nth-child(2) p {
+    font-size: 20px;
+    letter-spacing: 1px;
+}

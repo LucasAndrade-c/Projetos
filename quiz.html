@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CR7 - The Legacy</title>
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="quiz.css">
+
+</head>
+<body>
+    
+<nav>
+    <h1>CRISTIANO RONALDO</h1>
+
+<ul>
+    <li><a href="index.html#menu">MENU</a></li>
+    <li><a href="index.html#cr7">CR7</a></li>
+    <li><a href="quiz.html" class="ativo">QUIZ</a></li>
+    <li><a href="titulos.html">TÍTULOS</a></li>
+    <li><a href="cadastro.html">CADASTRO</a></li>
+</ul>
+</nav>
+
+<section class="legacy">
+
+    <div class="legacy-texto">
+
+        <span>THE ULTIMATE CR7 EXPERIENCE</span>
+
+        <h2>THE <br> <strong>LEGACY</strong></h2>
+
+        <p>Cinco clubes. Uma seleção. Um legado.</p>
+
+        <button id="iniciar">
+            INICIAR JORNADA →
+        </button>
+
+    </div>
+
+</section>
+
+<section id="jornada" class="jornada">
+
+    <h2>ESCOLHA SUA ETAPA</h2>
+    <p>Reviva a história de uma lenda.</p>
+
+<div class="fases">
+    <div class="fase">
+        <img src="img/cr7porto.jpg">
+        <h3>SPORTING</h3>
+        <div class="recorde">
+    <span>🏆 MELHOR RESULTADO</span>
+    <h3 id="recorde-0">-- PTS</h3>
+</div>
+        <button id="jogar-sporting">JOGAR</button>
+    </div>
+
+    <div class="fase bloqueada">
+        <img src="img/legacyunited.jpg">
+        <h3>MANCHESTER UNITED</h3>
+        <div class="recorde">
+    <span>🏆 MELHOR RESULTADO</span>
+    <h3 id="recorde-1">-- PTS</h3>
+</div>
+        <button disabled>BLOQUEADO</button>
+    </div>
+
+    <div class="fase bloqueada">
+        <img src="img/legacyreal.jpg">
+        <h3>REAL MADRID</h3>
+        <div class="recorde">
+    <span>🏆 MELHOR RESULTADO</span>
+    <h3 id="recorde-2">-- PTS</h3>
+</div>
+        <button disabled>BLOQUEADO</button>
+    </div>
+
+<div class="fase bloqueada">
+    <img src="img/legacyjuve.jpg">
+    <h3>JUVENTUS</h3>
+    <div class="recorde">
+    <span>🏆 MELHOR RESULTADO</span>
+    <h3 id="recorde-3">-- PTS</h3>
+</div>
+    <button disabled>BLOQUEADO</button>
+</div>
+
+<div class="fase bloqueada">
+    <img src="img/legacyalln.jpg">
+    <h3>AL-NASSR</h3>
+    <div class="recorde">
+    <span>🏆 MELHOR RESULTADO</span>
+    <h3 id="recorde-4">-- PTS</h3>
+</div>
+    <button disabled>BLOQUEADO</button>
+    </div>
+
+<div class="fase bloqueada">
+    <img src="img/imagem1.jpg">
+    <h3>PORTUGAL</h3>
+    <div class="recorde">
+    <span>🏆 MELHOR RESULTADO</span>
+    <h3 id="recorde-5">-- PTS</h3>
+</div>
+    <button disabled>BLOQUEADO</button>
+    </div>
+    </div>
+
+</section>
+
+<section id="tela-quiz" class="tela-quiz" hidden>
+    <div class="quiz-container">
+
+        <span class="fase-titulo" id="numero-fase">
+    THE LEGACY - FASE 01
+</span>
+<h2 id="nome-fase">SPORTING</h2>
+<p id="descricao-fase">O início de uma lenda</p>
+
+        <div class="quiz-info">
+    <span id="progresso">PERGUNTA 01/05</span>
+    <span id="tempo">TEMPO: 30s</span>
+    <span id="pontos">PONTUAÇÃO: 0</span>
+</div>
+        <div class="barra-progresso">
+            <div id="barra"></div>
+        </div>
+
+        <h3 id="pergunta">
+            Em qual ano Cristiano Ronaldo estreou
+            pela equipe principal do Sporting?
+        </h3>
+        <div id="alternativas">
+            <button>2000</button>
+            <button>2001</button>
+            <button>2002</button>
+            <button>2003</button>
+        </div>
+
+    <button id="proxima" disabled>
+    PRÓXIMA PERGUNTA →
+</button>
+
+<p id="feedback"></p>
+
+    </div>
+</section>
+
+<section id="tela-final" class="tela-final" hidden>
+
+    <div class="trofeu">🏆</div>
+
+    <span>THE ULTIMATE CR7 EXPERIENCE</span>
+
+    <h2>LEGACY COMPLETED</h2>
+
+    <h3>VOCÊ É UMA LENDA!</h3>
+
+    <p>A jornada termina. O legado é eterno.</p>
+
+    <div class="resultado-final">
+
+        <div>
+            <h2>6/6</h2>
+            <p>FASES</p>
+        </div>
+
+        <div>
+            <h2 id="total-pontos">0</h2>
+            <p>PONTOS</p>
+        </div>
+
+        <div>
+            <h2 id="precisao">0%</h2>
+            <p>PRECISÃO</p>
+        </div>
+
+    </div>
+
+    <p>CLASSIFICAÇÃO FINAL</p>
+
+    <h2 id="classificacao">THE GOAT</h2>
+
+    <button id="reiniciar">
+        REINICIAR JORNADA ↻
+    </button>
+
+    <a href="index.html" class="voltar-menu">
+        VOLTAR AO MENU
+    </a>
+
+</section>
+
+<script src="quiz.js"></script>
+
+
+
+
+
+
+
+
+</body>
+</html>

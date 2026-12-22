@@ -1,0 +1,385 @@
+.legacy{
+    min-height: 85vh;
+
+    background: linear-gradient(
+        to right,
+        black,
+        rgba(0, 0, 0, 0.2)
+    ), url(img/legacy.jpg);
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    padding: 0 4%; 
+}
+.legacy-texto{
+    color: white;
+    font-family: "Bebas Neue", sans-serif
+}
+.legacy-texto span{
+    color: #d4af37;
+    font-size: 24px;
+    letter-spacing: 6px;
+}
+.legacy-texto h2{
+    font-size: clamp(90px, 13vw, 210px);
+    line-height: 0.85;
+    margin: 30px 0;
+}
+.legacy-texto h2 strong{
+    color: #d4af37;
+}
+
+.legacy-texto p{
+    font-size: 30px;
+    letter-spacing: 3px;
+    margin-bottom: 35px;
+}
+#iniciar{
+    background: linear-gradient(135deg, #f5d76e, #b8860b);
+    color: black;
+    border: none;
+    padding: 20px 55px;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 28px;
+    letter-spacing: 4px;
+    cursor: pointer;
+    transition: 0.4 ease;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.3s);
+}
+#iniciar:hover{
+    background-color: white;
+    transform: scale(1.06);
+    box-shadow: 0 0 35px #d4af37;
+}
+#iniciar:active {
+    transform: scale(0.97);
+}
+.jornada{
+    min-height: 100vh;
+    padding: 60px 8%;
+    background-color: #080808;
+    color: white;
+    font-family: "Bebas Neue", sans-serif;
+    text-align: center;
+    scroll-margin-top: 80px;
+}
+.jornada h2{
+    font-size: 75px;
+    color: #d4af37;
+    margin: 0;
+    letter-spacing: 5px;
+}
+.jornada > p {
+    font-size: 25px;
+    letter-spacing: 4px;
+    color: #aaaaaa;
+}
+.fases{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+}
+.fase{
+    background-color: #111111;
+    border: 1px solid #d4af37;
+    overflow: hidden;
+    transition: 0.4s ease;
+    padding-bottom: 25px;
+}
+.fase img{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+}
+.fase h3{
+    font-size: 35px;
+    letter-spacing: 3px;
+    margin: 20px 0 5px;
+}
+.fase p{
+    font-size: 20px;
+    color: #aaaaaa;
+    margin: 10px;
+}
+.fase button {
+    background: linear-gradient(135deg, #f5d76e, #b8860b);
+    color: black;
+    border: none;
+    padding: 12px 40px;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 23px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+.fase button:hover:not(:disabled) {
+    background: white;
+    box-shadow: 0 0 20px #d4af37;
+}
+.fase:not(.bloqueada):hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #d4af3740;
+}
+.fase.bloqueada {
+    border-color: #333333;
+}
+.bloqueada img {
+    filter: grayscale(100%) brightness(45%);
+}
+.bloqueada h3 {
+    color: #777777;
+}
+.bloqueada button {
+    background: #222222;
+    color: #777777;
+    cursor: not-allowed;
+}
+.bloqueada button::before {
+    content: "🔒";
+    margin-right: 10px;
+}
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+}
+
+.tela-quiz{
+    min-height: 100vh;
+    padding: 100px 10%;
+    background: #080808;
+    color: white;
+    font-family: "Bebas Neue", sans-serif;
+}
+.quiz-container{
+    max-width: 900px;
+    margin: auto;
+}
+.fase-titulo{
+    color: #d4af37;
+    font-size: 22px;
+    letter-spacing: 5px;
+}
+.quiz-container h2{
+    font-size: 100px;
+    margin: 15px 0 0;
+}
+.quiz-container p{
+    color: #d4af37;
+    font-size: 30px;
+    letter-spacing: 3px;
+}
+.quiz-info{
+    display: flex;
+    justify-content: space-between;
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+.barra-progresso{
+    width: 100%;
+    height: 6px;
+    background: #333;
+    margin-top: 15px;
+}
+#barra{
+    width: 20%;
+    height: 100%;
+    background: #d4af37;
+    transition: 0.4s ease;
+}
+#pergunta{
+    font-size: 38px;
+    margin: 40px 0;
+    letter-spacing: 2px;
+}
+#alternativas {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+#alternativas button {
+    background: #151515;
+    color: white;
+    border: 1px solid #444;
+    padding: 20px;
+    text-align: left;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 26px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+#alternativas button:hover {
+    border-color: #d4af37;
+    color: #d4af37;
+    transform: translateX(8px);
+}
+#proxima {
+    background: linear-gradient(135deg, #f5d76e, #b8860b);
+    color: black;
+    border: none;
+    padding: 18px 35px;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 25px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    margin-top: 10px;
+    float: right;
+}
+#alternativas button.correta {
+    background: #17452b;
+    border-color: #2ecc71;
+    color: #2ecc71;
+}
+#alternativas button.errada {
+    background: #591d24;
+    border-color: #e74c3c;
+    color: #e74c3c;
+}
+#alternativas button:disabled {
+    cursor: default;
+    transform: none;
+}
+#tempo {
+    color: #d4af37;
+}
+#proxima:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+#feedback {
+    font-size: 25px;
+    letter-spacing: 2px;
+    margin-top: 30px;
+}
+.tela-quiz[hidden] {
+    display: none;
+}
+.tela-final {
+    min-height: 100vh;
+    box-sizing: border-box;
+    background: radial-gradient(
+        ellipse at center,
+        #30230b,
+        #080808 65%
+    );
+    color: white;
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+    padding: 100px 30px;
+}
+
+.tela-final[hidden] {
+    display: none;
+}
+
+.trofeu {
+    font-size: 120px;
+    animation: flutuar 3s ease-in-out infinite;
+    filter: drop-shadow(0 0 25px #d4af37);
+}
+
+.tela-final span {
+    color: #d4af37;
+    letter-spacing: 6px;
+    font-size: 20px;
+}
+
+.tela-final > h2 {
+    font-size: 90px;
+    color: #d4af37;
+    margin: 20px 0;
+}
+
+.tela-final h3 {
+    font-size: 45px;
+    margin: 10px 0;
+}
+
+.tela-final p {
+    font-size: 24px;
+    letter-spacing: 3px;
+}
+
+.resultado-final {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 80px;
+    margin: 50px 0;
+}
+
+.resultado-final h2 {
+    font-size: 65px;
+    color: #d4af37;
+    margin: 0;
+}
+
+#classificacao {
+    font-size: 65px;
+}
+
+#reiniciar {
+    background: linear-gradient(
+        135deg, #f5d76e, #b8860b
+    );
+    color: black;
+    border: none;
+    padding: 20px 50px;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 26px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+
+#reiniciar:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 30px #d4af37;
+}
+
+.voltar-menu {
+    display: block;
+    color: #d4af37;
+    text-decoration: none;
+    font-size: 22px;
+    letter-spacing: 3px;
+    margin-top: 25px;
+}
+
+@keyframes flutuar {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+.recorde {
+    margin: 20px 0;
+    padding: 15px;
+    border-top: 1px solid #333;
+    font-family: "Bebas Neue", sans-serif;
+    text-align: center;
+}
+
+.recorde span {
+    color: #d4af37;
+    font-size: 17px;
+    letter-spacing: 2px;
+}
+
+.recorde h3 {
+    color: #d4af37;
+    font-size: 36px;
+    margin: 5px 0;
+    letter-spacing: 3px;
+}
